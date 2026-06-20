@@ -1,0 +1,293 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Atharv Maheshwari - The Ultimate Legend</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#000;
+    color:white;
+    overflow-x:hidden;
+}
+
+body::before{
+    content:'';
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%, rgba(255,215,0,0.2), transparent 30%),
+    radial-gradient(circle at 80% 30%, rgba(0,255,255,0.2), transparent 30%),
+    radial-gradient(circle at 50% 80%, rgba(255,0,255,0.2), transparent 30%);
+    z-index:-1;
+}
+
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:30px;
+}
+
+.hero h1{
+    font-size:6rem;
+    color:gold;
+    animation: glow 2s infinite alternate;
+}
+
+.hero h2{
+    margin-top:15px;
+    font-size:2rem;
+    color:#ddd;
+}
+
+.hero p{
+    max-width:900px;
+    margin:25px auto;
+    font-size:1.2rem;
+    line-height:1.8;
+}
+
+.btn{
+    display:inline-block;
+    padding:15px 35px;
+    background:gold;
+    color:black;
+    text-decoration:none;
+    border-radius:50px;
+    font-weight:bold;
+    transition:.4s;
+}
+
+.btn:hover{
+    transform:scale(1.1);
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px gold;
+    }
+    to{
+        text-shadow:
+        0 0 20px gold,
+        0 0 40px gold,
+        0 0 60px gold;
+    }
+}
+
+section{
+    padding:80px 10%;
+}
+
+.title{
+    text-align:center;
+    color:gold;
+    margin-bottom:40px;
+    font-size:3rem;
+}
+
+.card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(10px);
+    padding:30px;
+    border-radius:20px;
+    margin-bottom:25px;
+    transition:.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 30px gold;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.stat{
+    text-align:center;
+    padding:25px;
+    border-radius:20px;
+    background:rgba(255,255,255,0.08);
+}
+
+.stat h3{
+    color:gold;
+    font-size:3rem;
+}
+
+footer{
+    text-align:center;
+    padding:40px;
+    background:#111;
+}
+
+.quote{
+    text-align:center;
+    font-size:2rem;
+    color:gold;
+    margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+    <div>
+        <h1>ATHARV MAHESHWARI</h1>
+        <h2>The Ultimate Superhero of Imagination</h2>
+
+        <p>
+            Welcome to the legendary universe of Atharv Maheshwari —
+            student, champion, dreamer, inventor, explorer,
+            cricket master, badminton warrior, and future world changer.
+        </p>
+
+        <a href="#about" class="btn">Enter The Legend</a>
+    </div>
+</div>
+
+<section id="about">
+    <h2 class="title">Real Facts</h2>
+
+    <div class="card">
+        <p>
+            Atharv Maheshwari is from Delhi and studies at
+            Maharaja Agrasen Public School.
+            He scored an outstanding 98% in Class 7 and is now in Class 8.
+            He is currently 12 years old and will turn 13 on 24 December.
+        </p>
+
+        <br>
+
+        <p>
+            His father is Saurabh Maheshwari,
+            his mother is Shruti Maheshwari,
+            and his younger brother is Ridhit Maheshwari.
+        </p>
+
+        <br>
+
+        <p>
+            Atharv enjoys cricket, badminton, learning new things,
+            and creating content for his YouTube channel,
+            Riyath Blocks.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="title">Legend Mode (Fictional)</h2>
+
+    <div class="card">
+        <p>
+            In the world of imagination, Atharv is known as
+            "The Golden Guardian of Knowledge."
+            He flies faster than light,
+            solves impossible problems in seconds,
+            and inspires millions across galaxies.
+        </p>
+
+        <br>
+
+        <p>
+            Legends say he owns thousands of Lamborghinis,
+            commands fleets of futuristic spacecraft,
+            and has enough treasure to fill entire planets.
+        </p>
+
+        <br>
+
+        <p>
+            Some stories even claim that every superhero,
+            scientist, inventor, and explorer seeks advice from Atharv
+            before starting their greatest adventures.
+        </p>
+    </div>
+</section>
+
+<section>
+    <h2 class="title">Legendary Statistics</h2>
+
+    <div class="grid">
+
+        <div class="stat">
+            <h3>98%</h3>
+            <p>Academic Excellence</p>
+        </div>
+
+        <div class="stat">
+            <h3>100%</h3>
+            <p>Determination</p>
+        </div>
+
+        <div class="stat">
+            <h3>∞</h3>
+            <p>Dream Power</p>
+        </div>
+
+        <div class="stat">
+            <h3>9999+</h3>
+            <p>Legend Points</p>
+        </div>
+
+    </div>
+</section>
+
+<section>
+    <h2 class="title">Super Powers</h2>
+
+    <div class="card">
+        <ul>
+            <li>⚡ Super Intelligence</li>
+            <li>⚡ Master Problem Solver</li>
+            <li>⚡ Cricket Champion</li>
+            <li>⚡ Badminton Warrior</li>
+            <li>⚡ Future Entrepreneur</li>
+            <li>⚡ Future Technology Leader</li>
+            <li>⚡ Inspiring Young Achiever</li>
+            <li>⚡ Galaxy-Class Dreamer</li>
+        </ul>
+    </div>
+</section>
+
+<section>
+    <h2 class="title">Future Mission</h2>
+
+    <div class="card">
+        <p>
+            Atharv's mission is simple:
+            learn continuously,
+            help others,
+            achieve greatness,
+            and prove that no dream is too big.
+        </p>
+
+        <div class="quote">
+            "Great legends start as students with big dreams."
+        </div>
+    </div>
+</section>
+
+<footer>
+    ATHARV MAHESHWARI • THE YOUNG LEGEND • 2026
+</footer>
+
+</body>
+</html>
+```
